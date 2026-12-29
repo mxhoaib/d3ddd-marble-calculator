@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{width:340px;margin:0;font-family:Arial,Helvetica,sans-serif;color:#1c1c1e;background:#faf7f0}
+header{background:#1c1c1e;color:#c6a15b;padding:16px;text-align:center}
+.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:4px;font-weight:bold}
+.tag{color:#f0ebe1;font-size:12px;margin-top:4px;letter-spacing:1px;text-transform:uppercase}
+section{padding:14px 16px;border-bottom:1px solid #e6dcc8}
+h2{font-family:Georgia,serif;font-size:16px;margin:0 0 10px;color:#1c1c1e}
+label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;margin:7px 0}
+input{width:110px;padding:7px;border:1px solid #d8cbb0;border-radius:8px;background:#fff;font-size:13px}
+button{width:100%;padding:10px;margin-top:10px;border:0;border-radius:10px;background:#c6a15b;color:#fff;font-weight:bold;cursor:pointer}
+button:hover{background:#a98848}
+#result,#boqResult{margin-top:10px;font-size:13px;line-height:1.6;background:#fff;border:1px solid #e6dcc8;border-radius:10px;padding:10px;display:none}
+#result b,#boqResult b{color:#8a6d2f}
+footer{padding:14px 16px;text-align:center;font-size:12px;color:#5a554b}
+footer nav{display:flex;justify-content:center;gap:14px;margin:8px 0}
+footer a{color:#8a6d2f;font-weight:bold;text-decoration:none}
+footer small{display:block;line-height:1.5}

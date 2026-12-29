@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>D3DDD Marble &amp; Shop Drawing Calculator</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <div class="logo">D3DDD</div>
+  <div class="tag">Marble &amp; Shop Drawing Calculator</div>
+</header>
+
+<section>
+  <h2>Marble / Stone Area</h2>
+  <label>Length (m)<input id="length" type="number" min="0" step="0.01" value="10"></label>
+  <label>Width (m)<input id="width" type="number" min="0" step="0.01" value="4"></label>
+  <label>Wastage (%)<input id="wastage" type="number" min="0" max="100" step="0.5" value="10"></label>
+  <label>Slab length (m)<input id="slabL" type="number" min="0" step="0.01" value="2.8"></label>
+  <label>Slab width (m)<input id="slabW" type="number" min="0" step="0.01" value="1.8"></label>
+  <label>Rate per m² (AED, optional)<input id="rate" type="number" min="0" step="1" placeholder="e.g. 450"></label>
+  <button id="calc">Calculate</button>
+  <div id="result" aria-live="polite"></div>
+</section>
+
+<section class="boq">
+  <h2>BOQ Quick Calc</h2>
+  <label>Quantity<input id="qty" type="number" min="0" step="0.01" placeholder="Qty"></label>
+  <label>Unit rate (AED)<input id="unitRate" type="number" min="0" step="0.01" placeholder="Rate"></label>
+  <button id="calcBoq">BOQ Total</button>
+  <div id="boqResult" aria-live="polite"></div>
+</section>
+
+<footer>
+  <p>Fabrication-ready marble shop drawings, drafting, BOQ &amp; 3D renders.</p>
+  <nav>
+    <a href="https://d3ddd.com" target="_blank" rel="noopener">d3ddd.com</a>
+    <a href="https://d3ddd.com/projects/" target="_blank" rel="noopener">Projects</a>
+    <a href="mailto:info@d3ddd.com">info@d3ddd.com</a>
+  </nav>
+  <small>Estimates only — confirm cutting lists from approved shop drawings. No data is collected.</small>
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>
